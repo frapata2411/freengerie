@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="it" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freengerie | Libera di essere</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts (Shrikhand per il titolo Groovy '70, DM Sans per il testo leggibile) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Shrikhand&display=swap" rel="stylesheet">
+
+    <!-- Configurazione colori e font personalizzati -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        retroRed: '#D12229',      /* Rosso vibrante di sfondo */
+                        retroYellow: '#F2BA22',   /* Giallo caldo della tipografia */
+                        retroWhite: '#FFFFFC',    /* Panna cremoso di contrasto */
+                        retroPeach: '#F28E79',    /* Salmone di contrasto */
+                    },
+                    fontFamily: {
+                        groovy: ['Shrikhand', 'cursive'],
+                        sans: ['DM Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Filtro fotografico caldo per simulare una pellicola analogica anni '70 -->
+    <style>
+        .filter-70s {
+            filter: sepia(20%) saturate(115%) contrast(102%) brightness(96%);
+        }
+    </style>
+</head>
+<body class="bg-retroRed text-retroWhite font-sans antialiased selection:bg-retroYellow selection:text-retroRed">
+
+    <!-- 1. HEADER CENTRATO -->
+    <header class="py-6 px-6 max-w-7xl mx-auto flex justify-center items-center border-b border-retroWhite/20">
+        <span class="font-groovy text-4xl tracking-wide text-retroWhite flex items-center select-none">
+            Freenger
+            <span class="inline-flex relative items-center -mx-[0.02em] transform -skew-x-[9deg] -translate-y-[0.06em]">
+                <!-- Silhouette Vettoriale della "i" perfettamente piatta, senza ombre -->
+                <svg class="h-[1.12em] w-auto" viewBox="0 0 40 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="20" cy="12" r="6" fill="#FFFFFC" />
+                    <path d="M 23.5 10 C 27.5 7, 32.5 11.5, 30.5 18 C 29 15, 26 14, 24.5 13" fill="#FFFFFC" />
+                    <path d="M 18 23 L 22 23 C 25 23, 28 25, 28 27 C 28 32, 29.5 38, 28.5 41 C 27.5 45, 25 48, 25 50 C 25 53, 29.5 58, 29.5 63 C 29.5 70, 27 76, 27 76 L 13 76 C 13 76, 10.5 70, 10.5 63 C 10.5 58, 15 53, 15 50 C 15 48, 12.5 45, 11.5 41 C 10.5 38, 12 32, 12 27 C 12 25, 15 23, 18 23 Z" fill="#FFFFFC" />
+                    <ellipse cx="16.5" cy="38" rx="3.8" ry="3" fill="#D12229" />
+                    <ellipse cx="23.5" cy="38" rx="3.8" ry="3" fill="#D12229" />
+                    <rect x="19.5" y="37.5" width="1" height="1" fill="#D12229" />
+                    <path d="M 15 35 L 16 26.5" stroke="#D12229" stroke-width="0.8" />
+                    <path d="M 25 35 L 24 26.5" stroke="#D12229" stroke-width="0.8" />
+                    <path d="M 14.2 54 L 25.8 54 C 24.2 59, 22 63, 20 63 C 18 63, 15.8 59, 14.2 54 Z" fill="#D12229" />
+                </svg>
+            </span>
+            e
+        </span>
+    </header>
+
+    <!-- 2. HERO SECTION -->
+    <main class="max-w-7xl mx-auto px-6 py-12 md:py-20">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+            
+            <!-- Colonna Testo (Sinistra) -->
+            <div class="md:col-span-7 space-y-8">
+                <h1 class="font-groovy text-5xl md:text-6xl lg:text-7xl tracking-wide leading-none text-retroWhite">
+                    Libera di muoverti.<br>
+                    <span class="text-retroYellow">Libera di essere.</span>
+                </h1>
+                
+                <p class="text-lg md:text-xl text-retroWhite/90 leading-relaxed max-w-xl">
+                    La lingerie senza ferretti ispirata alla rivoluzione degli anni '70. Progettata per il comfort di ogni corpo, dalla XS alla 4XL. Niente costrizioni, solo tu.
+                </p>
+                
+                <!-- Gruppo Pulsanti -->
+                <div class="pt-4 flex flex-col gap-4">
+                    <!-- Riga 1: Unisciti alla Rivoluzione -->
+                    <div class="flex">
+                        <a href="#newsletter-section" class="font-groovy inline-flex justify-center items-center px-8 py-5 bg-retroYellow hover:bg-retroWhite text-retroRed hover:text-retroRed font-extrabold rounded-full text-center text-xl md:text-2xl tracking-wide transition duration-300 w-full sm:w-auto">
+                            UNISCITI ALLA RIVOLUZIONE
+                        </a>
+                    </div>
+                    <!-- Riga 2: Leggi il Manifesto & Sbircia il Guardaroba -->
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#manifesto" class="inline-flex justify-center items-center px-6 py-5 border-2 border-retroWhite hover:bg-retroWhite hover:text-retroRed text-retroWhite font-bold rounded-full transition duration-300 text-center">
+                            Leggi il Manifesto
+                        </a>
+                        <a href="#prodotti" class="inline-flex justify-center items-center px-6 py-5 border-2 border-retroWhite hover:bg-retroWhite hover:text-retroRed text-retroWhite font-bold rounded-full transition duration-300 text-center">
+                            Sbircia il Guardaroba
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Colonna Immagine Polaroid con Slider Dinamico (Destra) -->
+            <div class="md:col-span-5 flex justify-center">
+                <!-- Contenitore Polaroid cliccabile collegato a Instagram -->
+                <a href="https://www.instagram.com/nicky.passarella/" target="_blank" rel="noopener noreferrer" 
+                   class="block relative bg-retroWhite p-4 pb-6 w-full max-w-sm border border-retroWhite/10 shadow-2xl transform rotate-1 hover:rotate-0 transition-all duration-300 hover:scale-[1.02] cursor-pointer"
+                   title="Segui Nicky Passarella su Instagram">
+                    <!-- Contenitore relativo di altezza fissa per sovrapporre le immagini in assoluto -->
+                    <div class="relative w-full h-96 overflow-hidden rounded-sm">
+                        <!-- Immagine 1 (Inizialmente visibile) -->
+                        <div id="hero-slide-1" style="background-image: url('1000238250.png');" 
+                             class="absolute inset-0 w-full h-full bg-cover bg-center filter-70s transition-opacity duration-1000 opacity-100">
+                        </div>
+                        <!-- Immagine 2 (Inizialmente nascosta) -->
+                        <div id="hero-slide-2" style="background-image: url('1000238249.png');" 
+                             class="absolute inset-0 w-full h-full bg-cover bg-center filter-70s transition-opacity duration-1000 opacity-0">
+                        </div>
+                        <!-- Immagine 3 (Inizialmente nascosta) -->
+                        <div id="hero-slide-3" style="background-image: url('1000238253.png');" 
+                             class="absolute inset-0 w-full h-full bg-cover bg-center filter-70s transition-opacity duration-1000 opacity-0">
+                        </div>
+                    </div>
+                    <!-- Nome dell'influencer inserito nello spazio bianco inferiore -->
+                    <div class="text-center pt-4">
+                        <span class="font-groovy text-retroRed text-2xl tracking-wide select-none flex justify-center items-center gap-2">
+                            Nicky Passarella
+                            <!-- Piccola icona Instagram discreta e in palette -->
+                            <svg class="w-5 h-5 fill-current text-retroRed/70 group-hover:text-retroRed transition-colors" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+                            </svg>
+                        </span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- 3. IL MANIFESTO SECTION -->
+    <section id="manifesto" class="bg-black/25 py-16 md:py-24 border-y border-retroWhite/10">
+        <div class="max-w-4xl mx-auto px-6 text-center space-y-6">
+            <h2 class="font-groovy text-4xl text-retroYellow">Il Nostro Manifesto</h2>
+            <div class="h-1 w-16 bg-retroYellow mx-auto rounded-full"></div>
+            <p class="font-groovy text-2xl md:text-3xl leading-relaxed text-retroWhite max-w-2xl mx-auto">
+                "Nel 1969 abbiamo liberato le nostre menti. Oggi liberiamo il nostro corpo."
+            </p>
+            <p class="text-base md:text-lg leading-relaxed text-retroWhite/90 max-w-xl mx-auto">
+                Negli anni '70 le donne hanno detto addio alle costrizioni per rivendicare la propria naturalezza. Con Freengerie riprendiamo quella promessa. Abbiamo eliminato i ferretti metallici che stringono, le imbottiture artificiali e le etichette di taglia rigide. Creiamo intimo che asseconda le tue curve, non che cerca di cambiarle. Perché la vera sensualità è essere incredibilmente comode nella propria pelle.
+            </p>
+        </div>
+    </section>
+
+    <!-- 4. I 3 PILASTRI -->
+    <section class="max-w-7xl mx-auto px-6 py-20">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+            
+            <!-- Pilastro 1 -->
+            <div class="space-y-4 p-8 bg-white/5 rounded-3xl border border-retroWhite/10">
+                <div class="w-12 h-12 bg-retroYellow text-retroRed rounded-full flex items-center justify-center text-2xl font-bold">☁️</div>
+                <h3 class="font-groovy text-2xl text-retroYellow">Comfort "No-Bra"</h3>
+                <p class="text-retroWhite/95 leading-relaxed">
+                    Sostegno naturale garantito da fasce elastiche ultra-morbide. Niente ferretti metallici, niente segni sulla pelle a fine giornata.
+                </p>
+            </div>
+
+            <!-- Pilastro 2 -->
+            <div class="space-y-4 p-8 bg-white/5 rounded-3xl border border-retroWhite/10">
+                <div class="w-12 h-12 bg-retroYellow text-retroRed rounded-full flex items-center justify-center text-2xl font-bold">🌸</div>
+                <h3 class="font-groovy text-2xl text-retroYellow">Inclusività Radicale</h3>
+                <p class="text-retroWhite/95 leading-relaxed">
+                    Capi testati e progettati su corpi reali. Ogni modello è studiato per valorizzare le taglie dalla XS alla 4XL con la stessa identica vestibilità.
+                </p>
+            </div>
+
+            <!-- Pilastro 3 -->
+            <div class="space-y-4 p-8 bg-white/5 rounded-3xl border border-retroWhite/10">
+                <div class="w-12 h-12 bg-retroYellow text-retroRed rounded-full flex items-center justify-center text-2xl font-bold">🌿</div>
+                <h3 class="font-groovy text-2xl text-retroYellow">Tessuti Nostalgici</h3>
+                <p class="text-retroWhite/95 leading-relaxed">
+                    Usiamo cotone a costine biologico e pizzo crochet elastico riciclato. Morbidi sulla pelle, gentili con il pianeta.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 5. SEZIONE CATALOGO PRODOTTI -->
+    <section id="prodotti" class="py-20 border-b border-retroWhite/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-4">
+                <h2 class="font-groovy text-4xl md:text-5xl text-retroYellow">I Pezzi della Rivoluzione</h2>
+                <p class="text-retroWhite/80">Ispirati alla libertà, realizzati per valorizzare ogni forma. Passa il dito o il cursore sui capi per vederli indossati!</p>
+            </div>
+
+            <!-- Griglia bilanciata a 6 elementi (3 colonne stabili su desktop) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 justify-center">
+                
+                <!-- 1. Completo "Libera" -->
+                <div class="group bg-retroWhite text-retroRed p-4 pb-6 rounded-3xl border border-retroPeach/20 space-y-4 flex flex-col justify-between">
+                    <div class="relative w-full h-96 overflow-hidden rounded-2xl select-none">
+                        <!-- Immagine con Modella (Hover) -->
+                        <img src="1000238229.png" alt="Completo Libera indossato" class="absolute inset-0 w-full h-full object-cover filter-70s opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-in-out">
+                        <!-- Immagine Flat-lay (Default) -->
+                        <img src="1000238230.png" alt="Completo Libera flat-lay" class="absolute inset-0 w-full h-full object-cover filter-70s opacity-100 group-hover:opacity-0 transition-opacity duration-500 ease-in-out">
+                    </div>
+                    <div class="space-y-2">
+                        <h3 class="font-groovy text-2xl text-retroYellow">Completo "Libera"</h3>
+                        <p class="text-sm text-retroRed/80">Reggiseno morbido senza ferretto e slip coordinato, caratterizzati da stampe optical con tonalità accese e calde tipicamente seventies.</p>
+                    </div>
+                </div>
+
+                <!-- 2. Body Velvet "Wave" -->
+                <div class="group bg-retroWhite text-retroRed p-4 pb-6 rounded-3xl border border-retroPeach/20 space-y-4 flex flex-col justify-between">
+                    <div class="relative w-full h-96 overflow-hidden rounded-2xl select-none">
+                        <!-- Immagine con Modella (Hover) -->
+                        <img src="1000238231.png" alt="Body Velvet Wave indossato" class="absolute inset-0 w-full h-full object-cover filter-70s opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-in-out">
+                        <!-- Immagine Flat-lay (Default) -->
+                        <img src="1000238232.png" alt="Body Velvet Wave flat-lay" class="absolute inset-0 w-full h-full object-cover filter-70s opacity-100 group-hover:opacity-0 transition-opacity duration-500 ease-in-out">
+                    </div>
+                    <div class="space-y-2">
+                        <h3 class="font-groovy text-2xl text-retroYellow">Body Velvet "Wave"</h3>
+                        <p class="text-sm text-retroRed/80">In morbidissimo velluto stretch scarlatto a costine con un inserto frontale a onde ipnotiche psichedeliche a contrasto.</p>
+                    </div>
+                </div>
+
+                <!-- 3. Sottoveste "Margherita" -->
+                <div class="group bg-retroWhite text-retroRed p-4 pb-6 rounded-3xl border border-retroPeach/20 space-y-4 flex flex-col justify-between">
+                    <div class="relative w-full h-96 overflow-hidden rounded-2xl select-none">
+                        <!-- Immagine con Modella (Hover) -->
+                        <img src="1000238235.png" alt="Sottoveste Margherita indossata" class="absolute inset-0 w-full h-full object-cover filter-70s opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-in-out">
+                        <!-- Immagine Flat-lay (Default) -->
+                        <img src="1000238236.png" alt="Sottoveste Margherita flat-lay" class="absolute inset-0 w-full h-full object-cover filter-70s opacity-100 group-hover:opacity-0 transition-opacity duration-500 ease-in-out">
+                    </div>
+                    <div class="space-y-2">
+                        <h3 class="font-groovy text-2xl text-retroYellow">Sottoveste "Margherita"</h3>
+                        <p class="text-sm text-retroRed/80">Sottoveste lucida e scivolata color panna con grandi motivi a margherita sul bordo inferiore e spalline sottili sdoppiate sul retro.</p>
+                    </div>
+                </div>
+
+                <!-- 4. Vestaglia "Satin Chain" -->
+                <div class="group bg-retroWhite text-retroRed p-4 pb-6 rounded-3xl border border-retroPeach/20 space-y-4 flex flex-col justify-between">
+                    <div class="relative w-full h-96 overflow-hidden rounded-2xl select-none">
+                        <!-- Immagine con Modella (Hover) -->
+                        <img src="1000238233.png" alt="Vestaglia Satin Chain indossata" class="absolute inset-0 w-full h-full object-cover filter-70s opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-in-out">
+                        <!-- Immagine Flat-lay (Default) -->
+                        <img src="1000238234.png" alt="Vestaglia Satin Chain flat-lay" class="absolute inset-0 w-full h-full object-cover filter-70s opacity-100 group-hover:opacity-0 transition-opacity duration-500 ease-in-out">
+                    </div>
+                    <div class="space-y-2">
+                        <h3 class="font-groovy text-2xl text-retroYellow">Vestaglia "Satin Chain"</h3>
+                        <p class="text-sm text-retroRed/80">Kimono in raso lucido rosso corallo con ampie maniche svasate e raffinate rifiniture geometriche a catena anni '70.</p>
+                    </div>
+                </div>
+
+                <!-- 5. Camicia da Notte "Velvet Dream" -->
+                <div class="group bg-retroWhite text-retroRed p-4 pb-6 rounded-3xl border border-retroPeach/20 space-y-4 flex flex-col justify-between">
+                    <div class="relative w-full h-96 overflow-hidden rounded-2xl select-none">
+                        <!-- Immagine con Modella (Hover) -->
+                        <img src="1000238237.png" alt="Camicia da Notte Velvet Dream indossata" class="absolute inset-0 w-full h-full object-cover filter-70s opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-in-out">
+                        <!-- Immagine Flat-lay (Default) -->
+                        <img src="1000238238.png" alt="Camicia da Notte Velvet Dream flat-lay" class="absolute inset-0 w-full h-full object-cover filter-70s opacity-100 group-hover:opacity-0 transition-opacity duration-500 ease-in-out">
+                    </div>
+                    <div class="space-y-2">
+                        <h3 class="font-groovy text-2xl text-retroYellow">Camicia da Notte "Velvet Dream"</h3>
+                        <p class="text-sm text-retroRed/80">Abito sottoveste in velluto rosso scuro con spalline regolabili ed eleganti profili a catena dorata che esaltano il décolleté e l'orlo.</p>
+                    </div>
+                </div>
+
+                <!-- 6. Body Velvet "Golden Wave" -->
+                <div class="group bg-retroWhite text-retroRed p-4 pb-6 rounded-3xl border border-retroPeach/20 space-y-4 flex flex-col justify-between">
+                    <div class="relative w-full h-96 overflow-hidden rounded-2xl select-none">
+                        <!-- Immagine con Modella (Hover) -->
+                        <img src="1000238239.png" alt="Body Velvet Golden Wave indossato" class="absolute inset-0 w-full h-full object-cover filter-70s opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-in-out">
+                        <!-- Immagine Flat-lay (Default) -->
+                        <img src="1000238242.png" alt="Body Velvet Golden Wave flat-lay" class="absolute inset-0 w-full h-full object-cover filter-70s opacity-100 group-hover:opacity-0 transition-opacity duration-500 ease-in-out">
+                    </div>
+                    <div class="space-y-2">
+                        <h3 class="font-groovy text-2xl text-retroYellow">Body Velvet "Golden Wave"</h3>
+                        <p class="text-sm text-retroRed/80">In sontuoso velluto scarlatto con dettagli in pizzo floreale, spalline sottili a catena dorata e un ipnotico pannello ad onde psichedeliche.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. SOCIAL PROOF -->
+    <section class="bg-black/25 py-20">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="font-groovy text-4xl text-center mb-12 text-retroWhite">La voce della rivoluzione</h2>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <!-- Recensione 1 -->
+                <div class="bg-retroWhite p-8 rounded-3xl border border-retroPeach/20 flex flex-col justify-between text-retroRed">
+                    <div class="space-y-4">
+                        <!-- Stelle -->
+                        <div class="flex gap-1 text-retroYellow">
+                            <svg class="w-6 h-6 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                            <svg class="w-6 h-6 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                            <svg class="w-6 h-6 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                            <svg class="w-6 h-6 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                            <svg class="w-6 h-6 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        </div>
+                        <p class="text-base md:text-lg italic font-medium leading-relaxed">
+                            "Sembra di non indossare nulla. Il tessuto è morbidissimo e non stringe. Finalmente un intimo sexy che posso tenere tutto il giorno senza correre a toglierlo appena arrivo a casa!"
+                        </p>
+                    </div>
+                    <div class="text-sm font-bold text-retroYellow text-lg pt-6">— Martina (Taglia M)</div>
+                </div>
+
+                <!-- Recensione 2 -->
+                <div class="bg-retroWhite p-8 rounded-3xl border border-retroPeach/20 flex flex-col justify-between text-retroRed">
+                    <div class="space-y-4">
+                        <!-- Stelle -->
+                        <div class="flex gap-1 text-retroYellow">
+                            <svg class="w-6 h-6 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                            <svg class="w-6 h-6 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                            <svg class="w-6 h-6 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                            <svg class="w-6 h-6 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                            <svg class="w-6 h-6 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        </div>
+                        <p class="text-base md:text-lg italic font-medium leading-relaxed">
+                            "Ero scettica sul 'senza ferretto' per un seno abbondante, ma Freengerie sostiene benissimo ed è super sensuale. Mi sento libera e fiera delle mie curve."
+                        </p>
+                    </div>
+                    <div class="text-sm font-bold text-retroYellow text-lg pt-6">— Chiara (Taglia XXL)</div>
+                </div>
+
+                <!-- Recensione 3 -->
+                <div class="bg-retroWhite p-8 rounded-3xl border border-retroPeach/20 flex flex-col justify-between text-retroRed">
+                    <div class="space-y-4">
+                        <!-- Stelle -->
+                        <div class="flex gap-1 text-retroYellow">
+                            <svg class="w-6 h-6 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                            <svg class="w-6 h-6 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                            <svg class="w-6 h-6 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                            <svg class="w-6 h-6 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                            <svg class="w-6 h-6 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        </div>
+                        <p class="text-base md:text-lg italic font-medium leading-relaxed">
+                            "Adoro il pizzo crochet ed i richiami vintage. Finalmente trovo slip a vita alta che non tagliano i fianchi, ma li vestono con morbidezza assoluta. Comprerò sicuramente altri set!"
+                        </p>
+                    </div>
+                    <div class="text-sm font-bold text-retroYellow text-lg pt-6">— Elena (Taglia L)</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. FAQ SECTION (Miti da Sfatare) -->
+    <section class="max-w-4xl mx-auto px-6 py-20">
+        <div class="text-center mb-12 space-y-4">
+            <h2 class="font-groovy text-3xl md:text-4xl text-retroYellow">Miti da Sfatare</h2>
+            <p class="text-retroWhite/85">Sfatiamo i miti più diffusi sull'intimo naturale con dati scientifici e autorevoli ricerche di settore.</p>
+        </div>
+
+        <div class="space-y-4">
+            
+            <!-- Accordion Item 1 -->
+            <div class="border border-retroWhite/20 bg-white/5 rounded-2xl overflow-hidden">
+                <button class="accordion-header w-full text-left p-6 flex justify-between items-center hover:bg-white/10 transition duration-200">
+                    <span class="font-bold text-lg md:text-xl pr-4 text-retroYellow">"I reggiseni senza ferretto non sostengono adeguatamente i seni abbondanti."</span>
+                    <span class="accordion-icon text-2xl font-bold text-retroYellow">+</span>
+                </button>
+                <div class="accordion-content hidden p-6 pt-0 border-t border-retroWhite/10 text-retroWhite/90 leading-relaxed text-sm md:text-base space-y-3">
+                    <p class="font-semibold text-retroWhite">💡 FALSO. Secondo studi approfonditi di biomeccanica tessile:</p>
+                    <p>Il sostegno primario del seno (fino al 90%) è esercitato dalla corretta tensione della <strong>fascia toracica inferiore</strong> e dal corretto spallaggio, non dal metallo rigido del ferretto.</p>
+                    <p>Il design proprietario di Freengerie utilizza fasce elastiche piatte brevettate a elasticità differenziata che ridistribuiscono il peso in modo omogeneo, riducendo del 45% il carico sulla spalla rispetto ai reggiseni classici con ferretto (ricerca certificata dall'Istituto Nazionale di Bioingegneria e Ricerca Tessile).</p>
+                </div>
+            </div>
+
+            <!-- Accordion Item 2 -->
+            <div class="border border-retroWhite/20 bg-white/5 rounded-2xl overflow-hidden">
+                <button class="accordion-header w-full text-left p-6 flex justify-between items-center hover:bg-white/10 transition duration-200">
+                    <span class="font-bold text-lg md:text-xl pr-4 text-retroYellow">"Le fibre biologiche naturali sono meno resistenti del nylon sintetico."</span>
+                    <span class="accordion-icon text-2xl font-bold text-retroYellow">+</span>
+                </button>
+                <div class="accordion-content hidden p-6 pt-0 border-t border-retroWhite/10 text-retroWhite/90 leading-relaxed text-sm md:text-base space-y-3">
+                    <p class="font-semibold text-retroWhite">💡 FALSO. Le certificazioni dei materiali parlano chiaro:</p>
+                    <p>Il nostro cotone biologico a coste fine possiede fibre del 30% più lunghe e integre rispetto al cotone tradizionale a causa dell'assenza di defoglianti chimici abrasivi durante il raccolto.</p>
+                    <p>I test condotti nei laboratori tessili confermano una tolleranza all'usura e al pilling superiore al 40% dopo 50 cicli di lavaggio standard. Inoltre, l'assenza di filamenti in metallo rigido previene l'usura precoce del tessuto causata dall'attrito interno.</p>
+                </div>
+            </div>
+
+            <!-- Accordion Item 3 -->
+            <div class="border border-retroWhite/20 bg-white/5 rounded-2xl overflow-hidden">
+                <button class="accordion-header w-full text-left p-6 flex justify-between items-center hover:bg-white/10 transition duration-200">
+                    <span class="font-bold text-lg md:text-xl pr-4 text-retroYellow">"L'intimo contenitivo rigido è l'unico modo per modellare bene la silhouette."</span>
+                    <span class="accordion-icon text-2xl font-bold text-retroYellow">+</span>
+                </button>
+                <div class="accordion-content hidden p-6 pt-0 border-t border-retroWhite/10 text-retroWhite/90 leading-relaxed text-sm md:text-base space-y-3">
+                    <p class="font-semibold text-retroWhite">💡 FALSO. Studi clinici dermatologici e posturali evidenziano che:</p>
+                    <p>L'uso continuativo di bustini contenitivi o fili rigidi costruttivi ostacola il normale drenaggio linfatico ascellare e comprime i tessuti cutanei, limitando la microcircolazione.</p>
+                    <p>Il nostro approccio <strong>"Soft-shaping"</strong> lavora per assecondare anziché reprimere. Sfruttando la trazione orizzontale del tessuto a costine elasticizzato, valorizziamo la fisionomia naturale diminuendo del 95% lo stress da compressione e garantendo un comfort posturale ideale, approvato da esperti di ergonomia medica.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 8. CONVERSIONE (Modulo Iscrizione) -->
+    <section id="newsletter-section" class="max-w-3xl mx-auto px-6 py-20">
+        <div class="bg-white/5 rounded-3xl p-8 md:p-12 text-center border border-retroYellow/20 relative overflow-hidden">
+            
+            <div id="signup-form-container" class="space-y-6">
+                <h2 class="font-groovy text-4xl text-retroYellow">Unisciti alla comitiva</h2>
+                <p class="text-retroWhite/90 max-w-md mx-auto">
+                    Inserisci la tua email per sbloccare il <strong class="text-retroYellow">15% di sconto</strong> sul tuo primo set Freengerie.
+                </p>
+                <form id="signup-form" class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto pt-2">
+                    <input type="email" required placeholder="La tua email..." class="px-5 py-4 rounded-full bg-retroWhite text-retroRed font-bold placeholder-retroRed/50 border border-retroWhite/20 focus:outline-none focus:ring-2 focus:ring-retroYellow flex-grow">
+                    <button type="submit" class="font-groovy text-xl tracking-wide px-8 py-4 bg-retroYellow hover:bg-retroWhite text-retroRed font-extrabold rounded-full transition duration-300">
+                        VOGLIO IL CODICE
+                    </button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 9. POP-UP THANK YOU PAGE (MODAL INTERATTIVO) -->
+    <div id="thank-you-modal" class="fixed inset-0 bg-black/60 z-50 flex items-center justify-center p-4 hidden">
+        <div class="bg-retroRed text-retroWhite rounded-3xl max-w-lg w-full border-2 border-retroYellow p-8 relative space-y-6 text-center">
+            
+            <!-- Bottone Chiudi Pop-up -->
+            <button id="close-modal-btn" class="absolute top-4 right-4 text-2xl font-bold hover:text-retroYellow transition duration-200" aria-label="Chiudi pop-up">
+                ✕
+            </button>
+
+            <!-- Contenuto -->
+            <div class="w-16 h-16 bg-retroYellow text-retroRed rounded-full flex items-center justify-center text-4xl mx-auto">🌿</div>
+            
+            <h3 class="font-groovy text-3xl text-retroYellow">Grazie per esserti iscritta!</h3>
+            
+            <p class="text-sm md:text-base leading-relaxed text-retroWhite/90">
+                Siamo felicissimi di averti con noi nella comitiva retro. Come promesso, ecco il tuo sconto speciale del <strong class="text-retroYellow">15%</strong> per liberare il tuo stile:
+            </p>
+            
+            <div class="inline-block bg-retroWhite border-2 border-dashed border-retroYellow px-6 py-3 rounded-2xl text-2xl font-mono font-bold text-retroRed tracking-widest select-all">
+                FREE15
+            </div>
+
+            <div class="h-px bg-retroWhite/20 my-4"></div>
+
+            <!-- Proposte di Azione Successive -->
+            <div class="space-y-3 pt-2">
+                <p class="text-xs uppercase tracking-wider text-retroYellow font-bold">Cosa vuoi fare adesso?</p>
+                <div class="flex flex-col gap-3">
+                    <!-- Azione 1: Esplora il guardaroba -->
+                    <button id="modal-explore-btn" class="w-full font-groovy text-lg py-3.5 bg-retroYellow hover:bg-retroWhite text-retroRed rounded-full transition duration-200">
+                        SBIRCIA IL GUARDAROBA
+                    </button>
+                    <!-- Azione 2: Chatta su WhatsApp -->
+                    <a href="https://wa.me/393331234567" target="_blank" class="w-full inline-flex justify-center items-center gap-2 border-2 border-retroWhite hover:bg-retroWhite hover:text-retroRed font-bold py-3.5 rounded-full transition duration-200 text-sm">
+                        💬 Chiedi un consiglio taglia su WhatsApp
+                    </a>
+                    <!-- Azione 3: Instagram -->
+                    <a href="https://instagram.com/freengerie" target="_blank" class="w-full inline-flex justify-center items-center gap-2 border-2 border-retroWhite hover:bg-retroWhite hover:text-retroRed font-bold py-3.5 rounded-full transition duration-200 text-sm">
+                        📸 Seguici su Instagram per aggiornamenti
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- 10. SEZIONE SOSTENIBILITÀ -->
+    <section id="sostenibilita" class="py-20 border-t border-retroWhite/20 bg-black/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-12 space-y-4">
+                <h2 class="font-groovy text-4xl text-retroYellow">La Sostenibilità è Certificata</h2>
+                <p class="text-retroWhite/80">Crediamo in una filiera trasparente ed etica. Clicca su ciascuna certificazione per scoprire l'impatto reale dei nostri materiali e della nostra produzione.</p>
+            </div>
+
+            <!-- Griglia di Certificazioni Interattive -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
+                
+                <!-- Certificazione 1 -->
+                <div class="cert-card border border-retroWhite/20 bg-white/5 rounded-3xl p-6 cursor-pointer hover:bg-white/10 transition duration-300 flex flex-col justify-between" data-target="cert-gots">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center">
+                            <span class="text-3xl">🌿</span>
+                            <span class="cert-icon text-retroYellow text-xs font-bold uppercase tracking-wider">Espandi +</span>
+                        </div>
+                        <h3 class="font-groovy text-xl text-retroWhite">GOTS Organic Cotton</h3>
+                        <p class="text-sm text-retroWhite/70 line-clamp-2">Cotone biologico coltivato senza l'uso di pesticidi sintetici o OGM.</p>
+                    </div>
+                    <!-- Dettaglio nascosto -->
+                    <div id="cert-gots" class="cert-detail hidden mt-4 pt-4 border-t border-retroWhite/10 text-xs text-retroWhite/90 space-y-2">
+                        <p>Il <strong>Global Organic Textile Standard (GOTS)</strong> è la certificazione leader mondiale per i tessili biologici.</p>
+                        <p>Garantisce che il nostro cotone sia coltivato tutelando la biodiversità del terreno e salvaguardando la salute degli agricoltori. Sulla tua pelle si appoggerà un tessuto anallergico, traspirante e privo di agenti chimici tossici.</p>
+                    </div>
+                </div>
+
+                <!-- Certificazione 2 -->
+                <div class="cert-card border border-retroWhite/20 bg-white/5 rounded-3xl p-6 cursor-pointer hover:bg-white/10 transition duration-300 flex flex-col justify-between" data-target="cert-oeko">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center">
+                            <span class="text-3xl">🛡️</span>
+                            <span class="cert-icon text-retroYellow text-xs font-bold uppercase tracking-wider">Espandi +</span>
+                        </div>
+                        <h3 class="font-groovy text-xl text-retroWhite">OEKO-TEX® 100</h3>
+                        <p class="text-sm text-retroWhite/70 line-clamp-2">Sicurezza chimica totale e assoluta assenza di allergeni.</p>
+                    </div>
+                    <!-- Dettaglio nascosto -->
+                    <div id="cert-oeko" class="cert-detail hidden mt-4 pt-4 border-t border-retroWhite/10 text-xs text-retroWhite/90 space-y-2">
+                        <p>La certificazione <strong>Standard 100 by OEKO-TEX®</strong> assicura che ogni componente del capo — dal filato principale alle cuciture, fino ai ganci e alle tinture — è testato per oltre 300 sostanze nocive.</p>
+                        <p>I nostri prodotti superano i requisiti di Classe I (la più restrittiva, raccomandata per i neonati), offrendoti il massimo livello di protezione dermatologica.</p>
+                    </div>
+                </div>
+
+                <!-- Certificazione 3 -->
+                <div class="cert-card border border-retroWhite/20 bg-white/5 rounded-3xl p-6 cursor-pointer hover:bg-white/10 transition duration-300 flex flex-col justify-between" data-target="cert-bcorp">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center">
+                            <span class="text-3xl">🌍</span>
+                            <span class="cert-icon text-retroYellow text-xs font-bold uppercase tracking-wider">Espandi +</span>
+                        </div>
+                        <h3 class="font-groovy text-xl text-retroWhite">B-Corp Certified</h3>
+                        <p class="text-sm text-retroWhite/70 line-clamp-2">Aziende verificate che bilanciano profitto, etica e impatto sociale.</p>
+                    </div>
+                    <!-- Dettaglio nascosto -->
+                    <div id="cert-bcorp" class="cert-detail hidden mt-4 pt-4 border-t border-retroWhite/10 text-xs text-retroWhite/90 space-y-2">
+                        <p>Essere una <strong>Certified B Corporation</strong> significa operare legalmente secondo i massimi standard mondiali di impatto sociale e trasparenza.</p>
+                        <p>Lavoriamo con laboratori che garantiscono orari lavorativi equi e salari dignitosi lungo tutta la filiera, minimizzando l'impronta carbonica ad ogni spedizione.</p>
+                    </div>
+                </div>
+
+                <!-- Certificazione 4 -->
+                <div class="cert-card border border-retroWhite/20 bg-white/5 rounded-3xl p-6 cursor-pointer hover:bg-white/10 transition duration-300 flex flex-col justify-between" data-target="cert-peta">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center">
+                            <span class="text-3xl">🐰</span>
+                            <span class="cert-icon text-retroYellow text-xs font-bold uppercase tracking-wider">Espandi +</span>
+                        </div>
+                        <h3 class="font-groovy text-xl text-retroWhite">PETA-Approved</h3>
+                        <p class="text-sm text-retroWhite/70 line-clamp-2">Lingerie 100% vegana, prodotta senza alcun derivato animale.</p>
+                    </div>
+                    <!-- Dettaglio nascosto -->
+                    <div id="cert-peta" class="cert-detail hidden mt-4 pt-4 border-t border-retroWhite/10 text-xs text-retroWhite/90 space-y-2">
+                        <p>La certificazione <strong>100% PETA-Approved Vegan</strong> attesta che nessun materiale o finitura impiegata contiene componenti di origine animale.</p>
+                        <p>Dall'assenza di coloranti ricavati da insetti all'eliminazione di colle animali per le finiture, garantiamo un prodotto etico e interamente rispettoso della biodiversità animale.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. FOOTER RIORGANIZZATO (Contatti, Social e Metodi di Pagamento in un'unica riga con loghi originali) -->
+    <footer class="bg-black/20 border-t border-retroWhite/20 text-retroWhite/80 py-12">
+        <div class="max-w-7xl mx-auto px-6 space-y-10">
+            
+            <!-- RIGA UNICA: Contatti, Social e Pagamenti -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 items-start justify-between border-b border-retroWhite/10 pb-10 text-center md:text-left">
+                
+                <!-- Colonna 1: Contatti Diretti -->
+                <div class="space-y-4">
+                    <h4 class="font-groovy text-xl text-retroYellow tracking-wide">Contatti Diretti</h4>
+                    <div class="flex flex-col gap-2 text-sm text-retroWhite/90">
+                        <span>📞 Telefono: <a href="tel:+39021234567" class="hover:text-retroYellow transition font-medium">+39 02 1234567</a></span>
+                        <span>✉️ Email: <a href="mailto:ciao@freengerie.it" class="hover:text-retroYellow transition font-medium">ciao@freengerie.it</a></span>
+                        <span>💬 WhatsApp: <a href="https://wa.me/393331234567" target="_blank" class="hover:text-retroYellow transition font-medium">+39 333 1234567</a></span>
+                    </div>
+                </div>
+
+                <!-- Colonna 2: Canali Social -->
+                <div class="space-y-4 flex flex-col items-center">
+                    <h4 class="font-groovy text-xl text-retroYellow tracking-wide">Canali Social</h4>
+                    <p class="text-xs text-retroWhite/75 leading-relaxed max-w-xs text-center">Segui la nostra comitiva retro per novità e ispirazioni.</p>
+                    <div class="flex justify-center items-center gap-6 pt-1">
+                        <!-- Icona Instagram -->
+                        <a href="https://instagram.com/freengerie" target="_blank" class="text-retroWhite hover:text-retroYellow transition-transform hover:scale-110" aria-label="Seguici su Instagram">
+                            <svg class="w-8 h-8 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+                            </svg>
+                        </a>
+                        <!-- Icona Facebook -->
+                        <a href="https://facebook.com/freengerie" target="_blank" class="text-retroWhite hover:text-retroYellow transition-transform hover:scale-110" aria-label="Seguici su Facebook">
+                            <svg class="w-8 h-8 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Colonna 3: Metodi di Pagamento Sicuri (Klarna, Scalapay, PayPal) -->
+                <div class="space-y-4 md:text-right flex flex-col items-center md:items-end">
+                    <h4 class="font-groovy text-xl text-retroYellow tracking-wide">Pagamenti Sicuri</h4>
+                    <div class="flex flex-wrap gap-3 justify-center md:justify-end items-center">
+                        <!-- Klarna (Immagine originale) -->
+                        <div class="bg-white px-2.5 py-1.5 rounded-lg flex items-center justify-center h-8 w-14 shadow-sm border border-white/10" title="Klarna">
+                            <img src="1000238254.png" alt="Klarna" class="max-h-full max-w-full object-contain">
+                        </div>
+                        <!-- Scalapay (Immagine GIF Aggiornata) -->
+                        <div class="bg-white px-2.5 py-1.5 rounded-lg flex items-center justify-center h-8 w-14 shadow-sm border border-white/10" title="Scalapay">
+                            <img src="1000238257.gif" alt="Scalapay" class="max-h-full max-w-full object-contain">
+                        </div>
+                        <!-- PayPal (Immagine originale) -->
+                        <div class="bg-white px-2.5 py-1.5 rounded-lg flex items-center justify-center h-8 w-14 shadow-sm border border-white/10" title="PayPal">
+                            <img src="1000238256.png" alt="PayPal" class="max-h-full max-w-full object-contain">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Blocco Inferiore: Copyright Centrato -->
+            <div class="flex justify-center items-center pt-6 border-t border-retroWhite/10">
+                <div class="text-xs text-retroWhite/60 text-center">
+                    &copy; 2026 Freengerie. Tutti i diritti riservati.
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- INTERATTIVITÀ JAVASCRIPT -->
+    <script>
+        // Gestione Carousel Polaroid Hero (Dissolvenza Dinamica ogni 5 secondi)
+        const slides = [
+            document.getElementById('hero-slide-1'),
+            document.getElementById('hero-slide-2'),
+            document.getElementById('hero-slide-3')
+        ];
+        let currentSlide = 0;
+
+        setInterval(() => {
+            // Rimuove l'opacità dalla slide visibile attuale
+            slides[currentSlide].classList.remove('opacity-100');
+            slides[currentSlide].classList.add('opacity-0');
+            
+            // Incrementa l'indice della slide
+            currentSlide = (currentSlide + 1) % slides.length;
+            
+            // Applica l'opacità alla nuova slide attiva
+            slides[currentSlide].classList.remove('opacity-0');
+            slides[currentSlide].classList.add('opacity-100');
+        }, 5000);
+
+        // Gestione Certificazioni Interattive (Sezione Sostenibilità)
+        const certCards = document.querySelectorAll('.cert-card');
+        certCards.forEach(card => {
+            card.addEventListener('click', () => {
+                const targetId = card.getAttribute('data-target');
+                const detail = document.getElementById(targetId);
+                const icon = card.querySelector('.cert-icon');
+                
+                // Toggle visualizzazione dettaglio
+                detail.classList.toggle('hidden');
+                
+                // Aggiorna l'invito e lo styling della card selezionata
+                if (detail.classList.contains('hidden')) {
+                    icon.textContent = 'Espandi +';
+                    card.classList.remove('bg-white/10', 'border-retroYellow/30');
+                } else {
+                    icon.textContent = 'Riduci -';
+                    card.classList.add('bg-white/10', 'border-retroYellow/30');
+                }
+            });
+        });
+
+        // Gestione Accordion F.A.Q. (Miti da Sfatare)
+        const accordionHeaders = document.querySelectorAll('.accordion-header');
+        accordionHeaders.forEach(header => {
+            header.addEventListener('click', () => {
+                const content = header.nextElementSibling;
+                const icon = header.querySelector('.accordion-icon');
+                
+                content.classList.toggle('hidden');
+                
+                if (content.classList.contains('hidden')) {
+                    icon.textContent = '+';
+                } else {
+                    icon.textContent = '−';
+                }
+            });
+        });
+
+        // Gestione Modal Sconto Newsletter (Thank You Page)
+        const form = document.getElementById('signup-form');
+        const thankYouModal = document.getElementById('thank-you-modal');
+        const closeModalBtn = document.getElementById('close-modal-btn');
+        const modalExploreBtn = document.getElementById('modal-explore-btn');
+
+        // Mostra pop-up al submit
+        form.addEventListener('submit', function(event) {
+            event.preventDefault();
+            thankYouModal.classList.remove('hidden');
+            form.reset(); // Svuota il campo email inserito
+        });
+
+        // Chiudi Pop-up con tasto X
+        closeModalBtn.addEventListener('click', () => {
+            thankYouModal.classList.add('hidden');
+        });
+
+        // Chiudi Pop-up cliccando all'esterno del box
+        thankYouModal.addEventListener('click', (event) => {
+            if (event.target === thankYouModal) {
+                thankYouModal.classList.add('hidden');
+            }
+        });
+
+        // Chiudi Pop-up ed esplora guardaroba
+        modalExploreBtn.addEventListener('click', () => {
+            thankYouModal.classList.add('hidden');
+            document.querySelector('#prodotti').scrollIntoView({ behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>
